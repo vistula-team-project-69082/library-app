@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Library App</h1>
+    <p>Manage books and loans · Student ID: <span id="student-id">69082</span></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 id="form-title">Add a new book</h2>
+      <form id="book-form">
+        <input type="text" id="book-title" placeholder="Title *">
+        <input type="text" id="book-author" placeholder="Author *">
+        <input type="number" id="book-year" placeholder="Published year">
+        <div class="form-buttons">
+          <button type="submit" id="book-submit">Add Book</button>
+          <button type="button" id="cancel-edit" class="secondary" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <p id="status-message"></p>
+
+    <section class="card">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search title or author…">
+        <select id="filter">
+          <option value="">All books</option>
+          <option value="true">Available</option>
+          <option value="false">Borrowed</option>
+        </select>
+      </div>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Title</th><th>Author</th><th>Year</th><th>Status</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="book-list"></tbody>
+      </table>
+      <p id="count"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
