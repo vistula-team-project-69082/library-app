@@ -157,7 +157,6 @@ All requests are also in [`requests.http`](requests.http) (IntelliJ HTTP Client)
 | Book deleted | [screenshot](doc/Ekran%20görüntüsü%202026-12-02%20163622.png) |
 | Application startup logs | [screenshot](doc/Ekran%20görüntüsü%202026-12-02%20163639.png) |
 | REST API JSON response (`/api/books`) | [screenshot](doc/Ekran%20görüntüsü%202026-12-02%20163658.png) |
-| Statistics endpoint | [screenshot](doc/statistics.png) |
 
 ![Main page](doc/Ekran%20görüntüsü%202026-12-02%20163352.png)
 
